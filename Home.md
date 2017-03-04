@@ -70,7 +70,7 @@ When your C# script depend on other (source and compiled) C# source modules you 
 
 Alternatively you can place the cursor on the directive (e.g. `//css_re|f`) and press F12 to trigger "Go To Definition" command to get the full information about the directive.   
 
-And of course you can find the complete CS-Script documentation on GigHib: https://github.com/oleg-shilo/cs-script/wiki
+And of course you can find the complete CS-Script documentation on GigHub: https://github.com/oleg-shilo/cs-script/wiki
 
 The following is the overview of the CS-Script functionality available with Sublime Text 3. The overview also highlights the major CS-Script featured:
 
