@@ -62,6 +62,9 @@ This means that on Windows the plugin (just out of box) will only support C# 5 s
 set `useAlternativeCompiler: %CSSCRIPT_DIR%\lib\CSSCodeProvider.v4.6.DLL` with <br>
 ContextMenu > CS-Script > Settings > CS-Script Config 
 
+Note: for a fresh new installation of the plugin (starting from v1.1.0) it automatically sets config to use built-in Roslyn binaries:
+`useAlternativeCompiler: CSSRoslynProvider.DLL`<br>
+`roslynDir: %syntaxer_dir%`  
 
 ### C# scripting with Sublime
 CS-Script ST3 plugin allows convenient editing and execution of the C# code directly from the editor. A C# script is any ECMA-compliant C# code. While any other C# based runtimes require C# code to be compiled into assemblies CS-Script allows direct C# execution by generating the assemblies on-fly. Thus you don't need to have any script specific configuration for executing your script. A single script file is fully sufficient as it contains everything that CS-Script needs to know to execute the script. 
