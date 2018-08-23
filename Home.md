@@ -21,7 +21,7 @@ Note the plugin was developed and tested against ST3 but not ST2.
 
 *__Package Control__*
 
-The plugin is yet to be submitted to the Package Control. 
+The plugin can be accessed on Sublime Text Package Control: https://packagecontrol.io/packages/CS-Script. 
 
 *__Manual__*
 
