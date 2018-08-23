@@ -302,6 +302,9 @@ All syntax errors by default are highlighted ST3 error scope style. Using this s
 - format_on_save <br>
 Format the code on saving.
 
+- show_tooltip_over_gutter <br>
+Enable/Disable tooltip over gutter. Useful when you want to allow other plugins to show their gutter tooltip. CS-Script tooltip over the text area is not affected by this setting.
+
 - syntaxcheck_on_save <br>
 Check code syntax on saving.
 
